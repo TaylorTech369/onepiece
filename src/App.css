@@ -1,0 +1,39 @@
+body {
+  justify-content: space-between;
+  /* background-color: rgb(149, 221, 255); */
+  background-color: rgb(226, 195, 149);
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  /* background-color: rgb(102, 207, 255); */
+  background-color: rgb(167, 134, 85);
+  padding-bottom: 10px;
+}
+
+#cartaoMembro {
+  display: flex;
+  /* background-color: aliceblue; */
+  background-color: rgb(255, 245, 233);
+  padding: 10px;
+  columns: 3;
+  margin: 10px;
+  width: 200px;
+  justify-content: center;
+}
+
+h4 {
+  display: flex;
+  font-size: 32px;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+
+}
+
+footer {
+  /* background-color: rgb(102, 207, 255); */
+  background-color: rgb(167, 134, 85);
+  padding-top: 10px;
+}
